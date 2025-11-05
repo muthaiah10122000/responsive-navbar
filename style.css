@@ -1,0 +1,115 @@
+body {
+
+    margin: 0;
+    padding: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-image: url(./pexels-edward-532643054-34034073.jpg);
+    background-size: cover;
+    height: 100vh;
+}
+
+nav {
+
+    background-color: rgb(142, 142, 225);
+    font-size: 28px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    color: white;
+}
+
+nav li {
+
+    display: inline-block;
+    margin: 0 8px;
+
+
+}
+
+nav a {
+
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+
+}
+
+.logo {
+
+    font-size: 36px;
+    font-weight: bolder;
+}
+
+nav a:hover {
+
+    color: whitesmoke;
+}
+
+nav img {
+
+    height: 50x;
+    width: 50px;
+    position: absolute;
+}
+
+.menu {
+
+    height : 3px;
+    width: 20px;
+    background-color: darkslateblue;
+    margin-bottom: 3px;
+}
+
+.dashboard {
+
+    cursor: pointer;
+    display: none;
+}
+
+@media all and (max-width:582px) {
+
+    nav {
+
+        flex-direction: column;
+    }
+    nav li {
+
+        display: block;
+        padding: 10px;
+    }
+
+   .logo {
+
+    align-self: flex-start;
+    margin: 10px 0 0 30px;
+
+   }
+
+   ul {
+
+    text-align: center;
+    padding: 0;
+    display: none;
+   }
+
+   .dashboard {
+
+    display: block;
+    position: absolute;
+    right: 20px;
+    top: 25px;
+   }
+
+   .showmenu {
+
+    display: block;
+   }
+
+   nav a:hover {
+
+    color: whitesmoke;
+}
+
+}
+
